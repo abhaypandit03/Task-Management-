@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #f1f5f9;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Headings */
+h1, h2 {
+    background: linear-gradient(90deg, #38bdf8, #6366f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Card Style */
+.auth-box, .input-box, .column {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Auth */
+.auth-box {
+    width: 320px;
+    margin: auto;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.1);
+    outline: none;
+    background: rgba(255,255,255,0.07);
+    color: #fff;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #38bdf8;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(90deg, #38bdf8, #6366f1);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* Links */
+a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Board */
+.board {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    align-items: flex-start;
+}
+
+/* Column */
+.column {
+    width: 280px;
+    height: 420px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.column h2 {
+    margin-bottom: 10px;
+    flex-shrink: 0;
+}
+
+/* Hide Scrollbar */
+.column::-webkit-scrollbar {
+    width: 0px;
+}
+
+/* Task Card */
+.task {
+    background: rgba(255,255,255,0.08);
+    padding: 12px;
+    border-radius: 10px;
+    margin: 10px 0;
+    cursor: grab;
+    transition: 0.25s ease;
+    border-left: 4px solid #38bdf8;
+}
+
+.task:hover {
+    transform: translateY(-4px);
+    background: rgba(255,255,255,0.12);
+}
+
+.timer {
+    font-size: 12px;
+    color: #94a3b8;
+}
